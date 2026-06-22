@@ -1,0 +1,5 @@
+*.wav
+.DS_Store
+VoiceBar/VoiceBar
+/tmp/voicebar*
+*.o
